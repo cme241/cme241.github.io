@@ -8,14 +8,15 @@ seo:
   name: CME 241
 ---
 
-Welcome to the Winter 2026 edition of **CME 241: Foundations of Reinforcement Learning with Applications in Finance**.
+Welcome to the Winter 2027 edition of **CME 241: Foundations of Reinforcement Learning with Applications in Finance**.
 
 - Instructor: [Prof. Ashwin Rao](http://stanford.edu/~ashlearn)
-- Course Assistant (CA): [Catherine Chen](https://icme.stanford.edu/people/catherine-chen)
-- Lectures: Wed & Fri 4:30pm-5:50pm in [Gates B12](https://campus-map.stanford.edu/?srch=GatesB12)
+- Course Assistant (CA): [Evan Robert](https://profiles.stanford.edu/intranet/evan-robert)
+- Lectures: Wed & Fri 4:30pm-5:50pm in [McMurtry 350](https://campus-map.stanford.edu/?srch=McMurtry+Art+Building+350)
 - [<b>Lecture Topics Schedule</b>](calendar.md)
-- Ashwin's Office Hours: Fri 2:30pm-4:00pm (or by appointment) in [ICME Mezzanine level, Room M05](https://campus-map.stanford.edu/?id=04-080)
-- Catherine's Office Hours: Wednesday 3:00 - 4:30 PM in Huang Basement (by appointment, please email beforehand)
+- Ashwin's Office Hours: Fri 2:30pm-4:00pm (or by appointment) in [Huang Engineering Center, ICME Mezzanine level, Room M05](https://campus-map.stanford.edu/?id=04-080)
+- Evan's Office Hours: Poll will be sent out on Ed Discussion (or by appointment)
+
 
 ## Table of contents
 {: .no_toc .text-delta }
@@ -48,33 +49,16 @@ Welcome to the Winter 2026 edition of **CME 241: Foundations of Reinforcement Le
 *   PDF version of textbook available as [free download](https://stanford.edu/~ashlearn/RLForFinanceBook/book.pdf)
 *   [Accompanying Python codebase (git repo)](https://github.com/TikhonJelvis/RL-book/tree/master/rl) to help you "learn through coding"
 *   [<b>Lecture Slides</b>](calendar.md)
-*   [Ed Discussion](https://edstem.org/us/courses/90295/discussion) (Online discussion forum)
+*   [Ed Discussion](https://edstem.org/us/courses/109530/discussion) (Online discussion forum)
 *   Python Code Design Material (course pre-req)
     * [Chapter 2 Colab](https://colab.research.google.com/drive/1OOz8vKQRyJeindRwp0cKC9rCENitx1vQ) (overview of the Python code design pre-reqs)
     * Python code design workshop - [Part1](https://colab.research.google.com/drive/1kN6RX031p4ExcKPkaBxgk7qx30Ds_U50?usp=sharing) and [Part2](https://colab.research.google.com/drive/1safN7aN8d3hvS9KJMdXTGv_aXhl9utkl) (dig deeper into the pre-reqs with these tutorials)
- 
-# Course Project
-The course project is meant to be configured within the realm of a broad topic that is of high practical
-relevance, has traditionally been challenging to solve, and is well suited for appropriate formulation
-and solution using the mathematical and computational techniques taught in this course. Each
-project group can specialize the project scope within this broad topic.
-
-The broad topic is <b>Personal Finance Optimization</b>. At various stages of our lives, we are
-trying to grow our wealth while simultaneously making payments on our obligations and tactically
-paying for optional/selective products and services that give us specific forms of satisfaction or
-enjoyment. We typically grow our wealth by receiving salary, bonuses and equity while doing jobs
-and by making appropriate choices on investments made with our savings (eg: stocks, real-estate,
-gold etc.) Our payments obligations are typically our rent or mortgage, vehicle payments, utility bills
-etc. Our tactical payments for optional/selective products/services giving us satisfaction/enjoyment
-can be wide-ranging - a vacation, a luxury car, a birthday celebration, a gift for a loved one etc.
-The objective is to maximize the aggregated <i>Utility of Consumption</i> (something that you will learn
-about during the course). The problem is to make a sequence of optimal decisions on the optional/selective products/services,
-amidst significant uncertainty around how our lives will transpire. [See details here](https://github.com/coverdrive/technical-documents/blob/master/finance/cme241/Project-Winter2026.pdf).
 
 # Grading
 
-*   45%: Assignments (15% per assignment, 3 total)
-*   50%: Course Project
+*   30%: Assignments (7.5% per assignment, 4 total)
+*   25%: Mid-Term Exam
+*   40%: Final Exam
 *   5%: Attendance (18/20 minimum lecture attendance)
 
 # Access and Accommodations
